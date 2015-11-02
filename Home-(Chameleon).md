@@ -1,6 +1,6 @@
 Welcome to the chameleon-transactional-kvstore wiki!
 
-Chameleon is a distributed, fully-replicated (yet not sharded), transactional, main-memory, key-value data store.
+`Chameleon` is a distributed, partitioned, replicated, main-memory, transactional key-value data store.
 This wiki aims to explain what it features and how it is implemented.
 
 *This wiki is a work in progress, and parts of it may still be under construction.*
