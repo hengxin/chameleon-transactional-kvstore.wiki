@@ -2,8 +2,8 @@
   We implement a column-oriented "table", inspired by Cassandra.
 
 ## Communication
-  We employ a custom RPC system with Kryo for serialization.
-  How to implement `remote call` (which are blocking) and `send & receive` (which are asynchronous; JMS???)
+  For blocking, synchronous remote call, we use Java RMI.
+  For non-blocking, asynchronous message sending and receiving, we use [HornetQ](http://hornetq.jboss.org/).
 
 ## Protocol 
 
