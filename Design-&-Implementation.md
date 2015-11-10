@@ -1,7 +1,11 @@
 ## Data Model
   We implement a column-oriented "table", inspired by Cassandra.
 
-  At the master site, we support MVCC (multi-version concurrency control) by using [ConcurrentSkipListMap](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ConcurrentSkipListMap.html) as the underlying data structure.
+  At the master site, we support MVCC (multi-version concurrency control) by using [ConcurrentSkipListSet](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ConcurrentSkipListSet.html) as the underlying data structure.
+
+  Each slave site only maintains the *latest* versions for each data items it has ever seen (propagated from the master site). This data version is accessed under the protection of a [ReentrantReadWriteLock](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/locks/ReentrantReadWriteLock.html).
+
+  Clients buffer all updates of a transaction until it is about to commit.
 
 ## Communication
   For blocking, synchronous remote call, we use Java RMI.
