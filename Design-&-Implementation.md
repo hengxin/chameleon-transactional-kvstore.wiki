@@ -14,6 +14,11 @@
   For blocking, synchronous remote call, we use Java RMI.
   For non-blocking, asynchronous message sending and receiving, we use [HornetQ](http://hornetq.jboss.org/).
 
+### Java RMI for synchronous remote calls (e.g., `begin`, `read`, `write`, and `end` operations of transactions)
+
+### HornetQ for asynchronous messaging service (e.g., `propagate` and `receive`)
+
+
 ## Protocol 
 
 ### Client-side methods
