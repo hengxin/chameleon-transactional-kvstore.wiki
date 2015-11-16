@@ -32,4 +32,8 @@
   - `cd /var/lib/java`
   - `./chameleon-kvs-master.jar`
 
+## Deploy `chameleon` in dockers on multiple hosts
+
+This deployment needs 
+
 ## Deploy the dockers in Amazon
