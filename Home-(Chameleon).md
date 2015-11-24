@@ -8,5 +8,6 @@ This wiki aims to explain what it features and how it is implemented.
 - Motivation:
 - Features:
 - Architecture:
-- [Design & Implementation:](https://github.com/hengxin/chameleon-transactional-kvstore/wiki/Design-&-Implementation)
+- [Design Principles and Choices:](https://github.com/hengxin/chameleon-transactional-kvstore/wiki/Design-&-Implementation)
+- [Protocol:](https://github.com/hengxin/chameleon-transactional-kvstore/wiki/Protocol)
 - [Experiments:](https://github.com/hengxin/chameleon-transactional-kvstore/wiki/Experiments)
