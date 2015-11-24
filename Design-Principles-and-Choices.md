@@ -19,14 +19,3 @@ Java RMI is used for synchronous remote calls (e.g., `begin`, `read`, `write`, a
 
 ### HornetQ 
 HornetQ (an implementation of JMS) is used for asynchronous messaging service (e.g., `propagate` and `receive`)
-
-
-## Protocol 
-
-### Client-side methods
-
-### Master-side methods
-
-### Slave-side methods
-
-using ReentrantReadWriteLock
