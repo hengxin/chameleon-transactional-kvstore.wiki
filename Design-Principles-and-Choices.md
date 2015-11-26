@@ -17,5 +17,7 @@
 ### Java RMI 
 Java RMI is used for synchronous remote calls (e.g., `begin`, `read`, `write`, and `end` operations of transactions)
 
-### HornetQ 
-HornetQ (an implementation of JMS) is used for asynchronous messaging service (e.g., `propagate` and `receive`)
+### ActiveMQ
+We use [ActiveMQ](http://activemq.apache.org/) (which is an implementation of JMS) for asynchronous messaging service (e.g., `propagate` and `receive`).
+
+In our master-slave settings, the master is 
