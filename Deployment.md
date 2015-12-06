@@ -1,6 +1,19 @@
-## Deploy `chameleon` in dockers on a local host
+## Packaging 
 
-1. Package the `chameleon` into runnable `.jar` files.
+Because the `chameleon` project is managed by [`maven`](http://maven.apache.org/), the key to success in packaging is ***letting maven do all these stuffs for you***. You are not encouraged to do it manually with or without the help of your favorite IDE.
+
+The `chameleon` project contains a maven configuration file named `pom.xml`. The simple command `mvn:install` would suffice. 
+
+- [ ] More details about packaging
+
+## Deployment
+
+We describe three ways of deployment, from the easiest one on a local host to the hardest one in cloud.
+They all use the `docker` technology.
+
+### Deploy `chameleon` in dockers on a local host
+
+1. Choose a working directory.
   - `chameleon-kvs-master.jar`, `chameleon-kvs-client.jar`, and ``
   - put them under the same directory `$JAR_DIR`, for example, `~/eclipse-mars-projects/chameleon-docker/`
 
@@ -32,8 +45,8 @@
   - `cd /var/lib/java`
   - `./chameleon-kvs-master.jar`
 
-## Deploy `chameleon` in dockers on multiple hosts
+### Deploy `chameleon` in dockers on multiple hosts
 
 This deployment needs 
 
-## Deploy the dockers in Amazon
+### Deploy the dockers in Aliyun (阿里云)
