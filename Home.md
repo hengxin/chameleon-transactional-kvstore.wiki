@@ -10,5 +10,6 @@ This wiki aims to explain what it features and how it is implemented.
 - Architecture:
 - [Design Principles and Choices:](https://github.com/hengxin/chameleon-transactional-kvstore/wiki/Design-&-Implementation)
 - [Protocol:](https://github.com/hengxin/chameleon-transactional-kvstore/wiki/Protocol)
+- [Coding:](https://github.com/hengxin/chameleon-transactional-kvstore/wiki/Coding)
 - [Deployment:](https://github.com/hengxin/chameleon-transactional-kvstore/wiki/Deployment)
 - [Experiment:](https://github.com/hengxin/chameleon-transactional-kvstore/wiki/Experiments)
