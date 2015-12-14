@@ -13,3 +13,4 @@ This wiki aims to explain what it features and how it is implemented.
 - [Coding:](https://github.com/hengxin/chameleon-transactional-kvstore/wiki/Coding)
 - [Deployment:](https://github.com/hengxin/chameleon-transactional-kvstore/wiki/Deployment)
 - [Experiment:](https://github.com/hengxin/chameleon-transactional-kvstore/wiki/Experiments)
+- [RESTful Web Service:](https://github.com/hengxin/chameleon-transactional-kvstore/wiki/RESTful-Web-Service-for-Chameleon)
