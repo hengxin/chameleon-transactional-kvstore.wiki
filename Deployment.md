@@ -48,5 +48,3 @@ They all use the `docker` technology.
 ### Deploy `chameleon` in dockers on multiple hosts
 
 This deployment needs 
-
-### Deploy the dockers in Aliyun (阿里云)
